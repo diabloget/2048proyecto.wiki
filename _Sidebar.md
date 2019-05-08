@@ -1,0 +1,1 @@
+*[Descripción del problema](https://github.com/diabloget/2048proyecto/wiki/Descripci%C3%B3n-del-Problema)
