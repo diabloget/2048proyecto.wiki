@@ -15,6 +15,9 @@
 
 ![Historias de Usuario ](https://github.com/diabloget/2048proyecto/blob/master/Historias%20de%20usuario.png)
 
+###Distribución de historias de usuario por criticalidad
+![1](https://github.com/diabloget/2048proyecto/blob/master/Screenshot_2019-05-07%20Jonathana1196%20LeagueOfGems.png)
+
 
 
 
