@@ -8,7 +8,7 @@ Para los movimientos que no expliqué, la lógica entera es la misma, pero los v
 Explicación simple de lo que hace movimiento enfocado a la derecha:
 ![Explicación simple de lo que hace movimiento enfocado a la derecha](https://github.com/diabloget/2048proyecto/blob/master/WhatsApp%20Image%202019-05-07%20at%2010.04.07%20PM.jpeg)
 
-###Condicional de Derrota al quedarse sin movimientos disponibles.
+###Condicional de Derrota al quedarse sin movimientos disponibles
 Se intentó de varias formas simples, pero al ver que ninguna funcionaba por algún error tonto, decidí que mejor la programaba de alguna forma más tediosa con el fin de que funcionase sí o sí.
 El algorítmo en palabras simples lo único que hace es ir verificando si un número en cualquier parte del tablero puede sumarse o moverse hacia los números que tiene al lado. Lo que hace dificil al proceso antes mencionado es que, dependiendo el lugar del tablero en el que esté el número que se está verificando, necesita verificar los números que tienen al rededor; es decir, las esquinas todas verifican posiciones distintas, la primera esquina superior izquierda del tablero verificaría el número que tiene a la derecha y el número que tiene abajo, mientras que la esquina superior derecha verifica el número que tiene a la izquierda y abajo, incluso se podría mencionar que los cuatro números que se encuentran en el centro del cuadrado verifican todos la mismas direcciones entre sí, es decir, cualquiera de ellos verificará arriba, abajo, derecha y izquierda. Los laterales y el techo/base verifican posiciones opuestas según si es el lateral derecho o izquierdo a la vez que si es el techo o la base. El argorítmo terminará al llegar a la esquina inferior derecha y llamando a un pequeño ayudante al que nombré gameover, el cual si revise un valor True de la función anterior, nos terminará el juego dándonos la puntuación y la opción de volver al inicio.
 
@@ -21,7 +21,10 @@ Si recibía la base hexadecimal que es de las más "complicadas de traducir", ta
 Para no dejar sin explicar el traductor real; éste recibe un número cualquiera y de forma recursiva lo va dividiendo entre 16 de forma que el resultado sea entero y menor a 16, para que siga dividiendo el cociente entre 16 y al final, empezando desde el último resultado hasta llegar al primero que se obtuvo y definiéndolos como letras si son iguales o mayores a 10. 
 En el caso de los demás traductores la lógica es igual pero ignora el definir como letras ya que no se encuentran en su base. 
 
-### El resto de algorítmos.
+La última función auxiliar usada en el ejemplo, recibiendo 2048 para traducirlo a base hexadecimal.
+![Base hexa ejemplo ](https://github.com/diabloget/2048proyecto/blob/master/WhatsApp%20Image%202019-05-07%20at%2010.43.04%20PM.jpeg)
+
+### El resto de algorítmos
 En su mayoría
 
 
