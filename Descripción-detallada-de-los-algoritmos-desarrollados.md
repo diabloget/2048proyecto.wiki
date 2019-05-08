@@ -25,7 +25,7 @@ La última función auxiliar usada en el ejemplo, recibiendo 2048 para traducirl
 ![Base hexa ejemplo ](https://github.com/diabloget/2048proyecto/blob/master/WhatsApp%20Image%202019-05-07%20at%2010.43.04%20PM.jpeg)
 
 ### El resto de algorítmos
-En su mayoría
+En su mayoría son muy simples o usan bibliotecas externas para simplificarlos, como el Thread para la función de segundos límite o condición de derrota número 2, también para los números aleatorios generados en cada movimiento o al inicio usan la biblioteca random. 
 
 
  
