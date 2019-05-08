@@ -1,4 +1,4 @@
-Los algorítmos más complicados son el de movimiento, la condición de derrota al quedarse sin posibilidad de movimiento y el traductor.
+Los algoritmos más complicados son el de movimiento, la condición de derrota al quedarse sin posibilidad de movimiento y el traductor.
 
 ### Movimiento
 La función de movimiento fue definida de forma individual para cada dirección, es decir, cada dirección tiene su propia función de movimiento. La razón de que explique todas a la vez es que la lógica empleada en una se usa en todas las demás direcciones.
@@ -10,7 +10,7 @@ Explicación simple de lo que hace movimiento enfocado a la derecha:
 
 ### Condicional de Derrota al quedarse sin movimientos disponibles
 Se intentó de varias formas simples, pero al ver que ninguna funcionaba por algún error tonto, decidí que mejor la programaba de alguna forma más tediosa con el fin de que funcionase sí o sí.
-El algorítmo en palabras simples lo único que hace es ir verificando si un número en cualquier parte del tablero puede sumarse o moverse hacia los números que tiene al lado. Lo que hace dificil al proceso antes mencionado es que, dependiendo el lugar del tablero en el que esté el número que se está verificando, necesita verificar los números que tienen al rededor; es decir, las esquinas todas verifican posiciones distintas, la primera esquina superior izquierda del tablero verificaría el número que tiene a la derecha y el número que tiene abajo, mientras que la esquina superior derecha verifica el número que tiene a la izquierda y abajo, incluso se podría mencionar que los cuatro números que se encuentran en el centro del cuadrado verifican todos la mismas direcciones entre sí, es decir, cualquiera de ellos verificará arriba, abajo, derecha y izquierda. Los laterales y el techo/base verifican posiciones opuestas según si es el lateral derecho o izquierdo a la vez que si es el techo o la base. El argorítmo terminará al llegar a la esquina inferior derecha y llamando a un pequeño ayudante al que nombré gameover, el cual si revise un valor True de la función anterior, nos terminará el juego dándonos la puntuación y la opción de volver al inicio.
+El algoritmo en palabras simples lo único que hace es ir verificando si un número en cualquier parte del tablero puede sumarse o moverse hacia los números que tiene al lado. Lo que hace dificil al proceso antes mencionado es que, dependiendo el lugar del tablero en el que esté el número que se está verificando, necesita verificar los números que tienen al rededor; es decir, las esquinas todas verifican posiciones distintas, la primera esquina superior izquierda del tablero verificaría el número que tiene a la derecha y el número que tiene abajo, mientras que la esquina superior derecha verifica el número que tiene a la izquierda y abajo, incluso se podría mencionar que los cuatro números que se encuentran en el centro del cuadrado verifican todos la mismas direcciones entre sí, es decir, cualquiera de ellos verificará arriba, abajo, derecha y izquierda. Los laterales y el techo/base verifican posiciones opuestas según si es el lateral derecho o izquierdo a la vez que si es el techo o la base. El argorítmo terminará al llegar a la esquina inferior derecha y llamando a un pequeño ayudante al que nombré gameover, el cual si revise un valor True de la función anterior, nos terminará el juego dándonos la puntuación y la opción de volver al inicio.
 
 La siguiente imagen explica como es que se da la verificación de cada valor mediante flechas.
 ![Imagen de direcciones en derrota 1](https://github.com/diabloget/2048proyecto/blob/master/WhatsApp%20Image%202019-05-07%20at%201ss0.04.07%20PM.jpeg)
@@ -24,7 +24,7 @@ En el caso de los demás traductores la lógica es igual pero ignora el definir 
 La última función auxiliar usada en el ejemplo, recibiendo 2048 para traducirlo a base hexadecimal.
 ![Base hexa ejemplo ](https://github.com/diabloget/2048proyecto/blob/master/WhatsApp%20Image%202019-05-07%20at%2010.43.04%20PM.jpeg)
 
-### El resto de algorítmos
+### El resto de algoritmos
 En su mayoría son muy simples o usan bibliotecas externas para simplificarlos, como el Thread para la función de segundos límite o condición de derrota número 2, también para los números aleatorios generados en cada movimiento o al inicio usan la biblioteca random. 
 
 
