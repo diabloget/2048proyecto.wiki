@@ -17,5 +17,5 @@ David Robles Vargas 2019046824
 ### Profesor:
 Master Pedro Gutiérrez García.
  
-
-### Fecha: Cartago, CR, mayo 07, 2019
+### Cartago, CR.
+### Fecha: mayo 07, 2019
