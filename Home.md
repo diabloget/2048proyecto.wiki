@@ -15,7 +15,7 @@
 David Robles Vargas 2019046824
  
 ### Profesor:
-Ing. Pedro Gutiérrez García, M.SI
+Master Pedro Gutiérrez García.
  
 
 ### Fecha: Cartago, CR, mayo 07, 2019
