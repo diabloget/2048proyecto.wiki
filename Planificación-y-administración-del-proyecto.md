@@ -21,6 +21,9 @@
 ###Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 ![2](https://github.com/diabloget/2048proyecto/blob/master/2.png)
 
+###Descomposición de cada user story en tareas.
+
+
 
 
 
