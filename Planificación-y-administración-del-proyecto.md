@@ -18,6 +18,9 @@
 ###Distribución de historias de usuario por criticalidad
 ![1](https://github.com/diabloget/2048proyecto/blob/master/Screenshot_2019-05-07%20Jonathana1196%20LeagueOfGems.png)
 
+###Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
+![2](https://github.com/diabloget/2048proyecto/blob/master/2.png)
+
 
 
 
